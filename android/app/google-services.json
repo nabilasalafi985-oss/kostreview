@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1059420309142",
+    "project_id": "kostreview",
+    "storage_bucket": "kostreview.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059420309142:android:ebe6912acabb2efbdce4b7",
+        "android_client_info": {
+          "package_name": "com.example.tubes_kostreview"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1059420309142-7u0rlla0gvj15u6tc92vksogga018cob.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tubes_kostreview",
+            "certificate_hash": "ded9aa3b3770e7dd4a5509fdab41b35d03d574c2"
+          }
+        },
+        {
+          "client_id": "1059420309142-okh91i0duoqftctfahdu3kjkapusjb4a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQQ-zsWpB2RvIYhVeXCNCHPIuBpInZ-MQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1059420309142-okh91i0duoqftctfahdu3kjkapusjb4a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
